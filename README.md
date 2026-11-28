@@ -28,7 +28,7 @@
 
 * [PHP - gotenberg/gotenberg-php](https://github.com/gotenberg/gotenberg-php) ⭐ 406 | 🐛 0 | 🌐 PHP | 📅 2026-11-24
 * [C# - ChangemakerStudios/GotenbergSharpApiClient](https://github.com/ChangemakerStudios/GotenbergSharpApiClient) ⭐ 214 | 🐛 1 | 🌐 C# | 📅 2026-11-26
-* [TypeScript - cherfia/chromiumly](https://github.com/cherfia/chromiumly) ⭐ 172 | 🐛 1 | 🌐 TypeScript | 📅 2026-11-27
+* [TypeScript - cherfia/chromiumly](https://github.com/cherfia/chromiumly) ⭐ 172 | 🐛 2 | 🌐 TypeScript | 📅 2026-11-28
 * [Java - cherfia/jotenberg](https://github.com/cherfia/jotenberg) ⭐ 38 | 🐛 0 | 🌐 Java | 📅 2026-11-09
 
 ### Supports up to version 8
@@ -61,9 +61,9 @@
 
 ## Applications
 
-* [paperless-ngx/paperless-ngx](https://github.com/paperless-ngx/paperless-ngx) ⭐ 48,696 | 🐛 4 | 🌐 Python | 📅 2026-11-27 - a document management system that transforms your physical documents into a searchable online archive.
-* [getlago/lago](https://github.com/getlago/lago) ⭐ 10,931 | 🐛 18 | 🌐 Go | 📅 2026-11-27 - an open Source Billing API for Product Led SaaS. They use Gotenberg for PDF rendering.
-* [Pimcore](https://github.com/pimcore/pimcore) ⭐ 3,891 | 🐛 138 | 🌐 PHP | 📅 2026-11-27 - an open-source Data & Experience Management Platform: PIM, MDM, CDP, DAM, DXP/CMS & Digital Commerce.
+* [paperless-ngx/paperless-ngx](https://github.com/paperless-ngx/paperless-ngx) ⭐ 48,734 | 🐛 9 | 🌐 Python | 📅 2026-11-28 - a document management system that transforms your physical documents into a searchable online archive.
+* [getlago/lago](https://github.com/getlago/lago) ⭐ 10,932 | 🐛 19 | 🌐 Go | 📅 2026-11-28 - an open Source Billing API for Product Led SaaS. They use Gotenberg for PDF rendering.
+* [Pimcore](https://github.com/pimcore/pimcore) ⭐ 3,891 | 🐛 137 | 🌐 PHP | 📅 2026-11-27 - an open-source Data & Experience Management Platform: PIM, MDM, CDP, DAM, DXP/CMS & Digital Commerce.
 * [ShipSaaS/DocKing](https://github.com/shipsaas/docking) ⭐ 265 | 🐛 4 | 🌐 PHP | 📅 2024-05-23 - an open-source microservice to manage document templates & render PDFs for your apps.
 * [papihack/document-templating-service](https://github.com/PapiHack/document-templating-service) ⭐ 66 | 🐛 0 | 🌐 Python | 📅 2023-03-21 - a lightweight microservice for processing your documents, powered by a templating engine for injecting variables defined in it and use Gotenberg for PDF rendering.
 * [Gotenui](https://github.com/nktnet1/gotenui) ⭐ 2 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-27 - Web interface for PDF conversion and processing powered by Gotenberg.
@@ -77,7 +77,7 @@
 * [Gotenberg's GitHub organization](https://github.com/gotenberg)
 * [Grafikart's tutorial](https://grafikart.fr/tutoriels/gotenberg-php-pdf-1157) 🇫🇷 - Gotenberg **5.x** ⚠️
 * [ardas-it.com - How to Preview Document or File in a Browser for SaaS](https://ardas-it.com/how-to-preview-document-or-file-in-a-browser-for-saas)
-* [MaikuMori/helm-charts](https://github.com/MaikuMori/helm-charts) ⭐ 35 | 🐛 0 | 🌐 JavaScript | 📅 2026-11-27 - A Gotenberg helm chart, also available on [ArtifactHub](https://artifacthub.io/packages/helm/maikumori/gotenberg)
+* [MaikuMori/helm-charts](https://github.com/MaikuMori/helm-charts) ⭐ 35 | 🐛 0 | 🌐 JavaScript | 📅 2026-11-28 - A Gotenberg helm chart, also available on [ArtifactHub](https://artifacthub.io/packages/helm/maikumori/gotenberg)
 
 ## YouTube
 
@@ -88,4 +88,4 @@
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-27._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-28._
