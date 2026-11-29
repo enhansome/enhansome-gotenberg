@@ -98,8 +98,8 @@
                 "id": 472728976,
                 "language": "TypeScript",
                 "license": "MIT",
-                "last_commit": "2026-11-28T09:30:29Z",
-                "open_issues": 2,
+                "last_commit": "2026-11-29T06:32:57Z",
+                "open_issues": 1,
                 "owner": "cherfia",
                 "repo": "chromiumly",
                 "stars": 172,
@@ -323,7 +323,7 @@
                 "id": 725321953,
                 "language": "Kotlin",
                 "license": "MIT",
-                "last_commit": "2026-11-22T02:04:01Z",
+                "last_commit": "2026-11-29T02:04:02Z",
                 "open_issues": 4,
                 "owner": "marrek13",
                 "repo": "kotenberg",
@@ -630,11 +630,11 @@
             "id": 458648791,
             "language": "Python",
             "license": "GPL-3.0",
-            "last_commit": "2026-11-28T02:55:56Z",
-            "open_issues": 9,
+            "last_commit": "2026-11-29T12:17:15Z",
+            "open_issues": 7,
             "owner": "paperless-ngx",
             "repo": "paperless-ngx",
-            "stars": 48734,
+            "stars": 48769,
             "topics": [
               "ai",
               "angular",
@@ -668,7 +668,7 @@
             "open_issues": 19,
             "owner": "getlago",
             "repo": "lago",
-            "stars": 10932,
+            "stars": 10936,
             "topics": [
               "analytics",
               "billing",
@@ -828,7 +828,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T12:17:14.445Z",
+    "last_updated": "2026-11-29T12:31:04.970Z",
     "original_repository_info": {
       "archived": false,
       "description": ":rainbow: A curated list of awesome things related to Gotenberg.",
